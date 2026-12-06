@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudoku SAT — Resolver e Unicidade</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="header">
+      <h1>Sudoku SAT</h1>
+      <select id="presetSelect" class="select-input" aria-label="Escolher tabuleiro">
+        <option value="atividade">Tabuleiro da Atividade</option>
+        <option value="vazio">Grade Vazia</option>
+      </select>
+    </header>
+
+    <main class="board-card">
+      <div id="sudokuBoard" class="sudoku-board" role="grid" aria-label="Tabuleiro de Sudoku 9 por 9"></div>
+
+      <div class="action-bar">
+        <button id="solveBtn" type="button" class="btn btn-primary">Resolver Sudoku</button>
+        <button id="uniquenessBtn" type="button" class="btn btn-secondary">Testar Unicidade</button>
+        <button id="clearSolvedBtn" type="button" class="btn btn-ghost">Limpar Solução</button>
+        <button id="resetAllBtn" type="button" class="btn btn-ghost">Limpar Grade</button>
+      </div>
+
+      <div id="statusBanner" class="status-banner status-info" role="status">
+        Preencha ou escolha um tabuleiro e clique em <strong>Resolver Sudoku</strong> ou <strong>Testar Unicidade</strong>.
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
